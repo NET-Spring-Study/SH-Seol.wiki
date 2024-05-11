@@ -85,6 +85,9 @@ singleton방식은 여러 client가 하나의 같은 객체 인스턴스를 공�
 - 가급적 읽기만 가능해야 한다.
 - 필드 대신에 자바에서 공유되지 않는 지역변수, 파라미터, ThreadLocal 등을 사용해야 한다.
 
+![image](https://github.com/NET-Spring-Study/SH-Seol/assets/128975440/60c757cd-4f81-4c39-b724-6b4a524ac056)
+
+
 **Spring bean의 필드에 공유 값을 설정하면 큰 장애가 발생**
 
 ```java
