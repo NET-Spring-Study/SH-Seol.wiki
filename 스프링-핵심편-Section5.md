@@ -151,5 +151,3 @@ ConfigurationTest를 진행했는데 모두 다른 것이 떠서 왜인가 확�
 AppConfig에 @Bean에 static이 붙어있었기 때문!
 
 지우니 테스트 성공
-
-## @Configuration과 바이트코드 조작의 마법
