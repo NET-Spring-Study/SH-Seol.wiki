@@ -202,12 +202,12 @@ public class OrderServiceImpl implements OrderService{
 
 아래의 방법으로 해결할 수 있다.
 
-## @Autowired 필드 명, @Quilifier, @Primary
+## @Autowired 필드 명, @Qualifier, @Primary
 
 ### 조회 대상 빈이 2개 이상일 때 해결 방법
 
 - @Autowired 필드 명 매징
-- @Quilifier → @Quilifier끼리 매칭 → 빈 이름 매칭
+- @Qualifier → @Qualifier끼리 매칭 → 빈 이름 매칭
 - @Primary 사용
 
 ### @Autowired 필드 명 매칭
