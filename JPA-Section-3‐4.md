@@ -73,6 +73,9 @@ private void validateDuplicateMember(Member member) {
 
 - 실무에서는 같은 이름이 동시에 들어오면 둘 다 문제 없이 넘어가기에 유니크 제약 조건을 걸어야 한다.
 
+유니크 제약조건
+
+```java
 /**** 1번 방식 *****/
 @Entity()
 @Table(name="Member", uniqueConstraints = {
@@ -89,7 +92,6 @@ public class Member {
     private String phone;
     }
 
-
 /**** 2번 방식 *****/
 public class Member {
     @Id
@@ -102,6 +104,10 @@ public class Member {
     @Column(name="phone",unique = true)
     private String phone;
     }
+   
+```
+
+.
 
 @AllArgsConsturctor : 모든 것에 생성자
 
