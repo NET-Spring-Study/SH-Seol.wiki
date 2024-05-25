@@ -73,6 +73,36 @@ private void validateDuplicateMember(Member member) {
 
 - 실무에서는 같은 이름이 동시에 들어오면 둘 다 문제 없이 넘어가기에 유니크 제약 조건을 걸어야 한다.
 
+/**** 1번 방식 *****/
+@Entity()
+@Table(name="Member", uniqueConstraints = {
+        @UniqueConstraint(
+                name="NAME_AGE_UNIQUE",
+                columnNames={"NAME","AGE"}
+        )})
+public class Member {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;    //이걸 왜 Wrapper자료형으로 잡을까?
+
+    private String name;
+    private String phone;
+    }
+
+
+/**** 2번 방식 *****/
+public class Member {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;    //이걸 왜 Wrapper자료형으로 잡을까?
+
+    @Column(name="name",unique = true) //실행에는 영향을 주지 않는다. 단지 DDL생성에만 관여할 뿐이다.
+    private String name;
+
+    @Column(name="phone",unique = true)
+    private String phone;
+    }
+
 @AllArgsConsturctor : 모든 것에 생성자
 
 @RequiredArgsConstructor: final이 붙은 것만 생성자
